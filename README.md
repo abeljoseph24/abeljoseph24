@@ -16,7 +16,7 @@
 
 - 🎓 Currently studying **B.Tech. Computer Science** at **Symbiosis International University**
 - 🌱 I'm currently learning **CSS3, HTML5, Java, Operating Systems, Data Structures**
-- 💬 Ask me about **Python, C++, C**
+- 💬 Ask me about **Python, C++, C, DBMS (SQL)**
 
 ---
 

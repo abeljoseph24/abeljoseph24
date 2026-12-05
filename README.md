@@ -9,10 +9,14 @@
   </a>
 </p>
 
+<br/>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abeljoseph24&label=Profile%20Views&color=2ea043&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
-  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-39D353?style=for-the-badge&labelColor=0D1117" alt="B.Tech Computer Science" />
-  <img src="https://img.shields.io/badge/Semesters%20Completed-3-39D353?style=for-the-badge&labelColor=0D1117" alt="3 semesters completed" />
+  <img src="https://komarev.com/ghpvc/?username=abeljoseph24&label=Profile%20Views&color=39D353&style=for-the-badge" alt="Profile views" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-39D353?style=for-the-badge&labelColor=555555" alt="B.Tech Computer Science" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Semesters%20Completed-3-39D353?style=for-the-badge&labelColor=555555" alt="3 semesters completed" />
 </p>
 
 <br/>
@@ -51,7 +55,7 @@
 <h2 align="center">Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-handle">
+  <a href="https://www.linkedin.com/in/abel-joseph-77208227a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>

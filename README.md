@@ -22,7 +22,7 @@
 <p align="center">
   🎓 B.Tech. Computer Science student at <b>Symbiosis International University</b><br/>
   📚 Completed <b>3 semesters</b> so far<br/>
-  💬 Ask me about <b>Python, C++, C and DBMS (SQL)</b><br/>
+  💬 Ask me about <b>Python, C++, C, Operating Systems and DBMS (SQL)</b><br/>
   🚀 Building projects, experimenting, and learning in the open
 </p>
 
@@ -48,7 +48,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abeljoseph24&bg_color=0D1117&color=39D353&line=39D353&point=F0F6FC&area=true&area_color=39D353&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="95%" />
+  <img src="https://ghchart.rshah.org/39D353/abeljoseph24" alt="abeljoseph24's GitHub contribution graph" width="95%" />
 </p>
 
 <br/>
@@ -56,10 +56,10 @@
 <h2 align="center">Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-handle">
+  <a href="https://www.linkedin.com/in/abel-joseph-77208227a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="abel.joseph.btech2025@sitpune.edu.in">
     <img src="https://img.shields.io/badge/Email-2ea043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -70,3 +70,4 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=120&section=footer" alt="" width="100%" />
 </p>
+

@@ -22,7 +22,7 @@
 <p align="center">
   🎓 B.Tech. Computer Science student at <b>Symbiosis International University</b><br/>
   📚 Completed <b>3 semesters</b> so far<br/>
-  💬 Ask me about <b>Python, C++, C, Operating Systems and DBMS (SQL)</b><br/>
+  💬 Ask me about <b>Python, C++, C and DBMS (SQL)</b><br/>
   🚀 Building projects, experimenting, and learning in the open
 </p>
 
@@ -39,11 +39,6 @@
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abeljoseph24&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&border_radius=14" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abeljoseph24&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&border_radius=14" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=abeljoseph24&theme=github-dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&border_radius=14" alt="GitHub streak" />
 </p>
 
@@ -56,11 +51,8 @@
 <h2 align="center">Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abel-joseph-77208227a/">
+  <a href="https://www.linkedin.com/in/your-linkedin-handle">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="abel.joseph.btech2025@sitpune.edu.in">
-    <img src="https://img.shields.io/badge/Email-2ea043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -70,4 +62,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=120&section=footer" alt="" width="100%" />
 </p>
-

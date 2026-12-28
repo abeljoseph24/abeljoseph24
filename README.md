@@ -55,9 +55,11 @@
 
 <p align="center">
   Design Coordinator,
-  <a href="https://www.linkedin.com/company/gdgsitpune/home/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="18" /> <b>Google Developer Group (GDG) SIT Pune</b></a><br/>
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="" height="18" align="absmiddle" />
+  <a href="PASTE_GDSC_LINKEDIN_URL"><b>Google Developer Group (GDG) SIT Pune</b></a><br/>
   Ex-Media Coordinator,
-  <a href="https://www.linkedin.com/company/symbiosis-quantum-club/home/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="18" /> <b>Symbiosis Quantum Club (SQC)</b></a><br/>
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="" height="18" align="absmiddle" />
+  <a href="PASTE_QUANTUM_CLUB_LINKEDIN_URL"><b>Symbiosis Quantum Club (SQC)</b></a><br/>
   🏀 Basketball · 🏓 Table Tennis · 🏸 Badminton
 </p>
 

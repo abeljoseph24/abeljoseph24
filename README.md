@@ -1,22 +1,22 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:39D353&height=220&section=header&text=Abel%20Joseph&fontSize=64&fontColor=F0F6FC&fontAlignY=40&desc=Computer%20Science%20Student%20%C2%B7%20Lifelong%20Learner&descSize=20&descColor=C9F7D2&descAlignY=62" alt="Abel Joseph" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:39D353&height=220&section=header&text=Abel%20Joseph&fontSize=64&fontColor=F0F6FC&fontAlignY=40&desc=Writing%20Code%20%C2%B7%20Shooting%20Hoops&descSize=20&descColor=C9F7D2&descAlignY=62" alt="Abel Joseph" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=520&lines=Always+building+something+new+%F0%9F%9A%80;Exploring+Computer+Science+%F0%9F%92%BB;Learning+in+the+open+%F0%9F%8C%B1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=520&lines=Chasing+the+next+bucket+%F0%9F%8F%80;Exploring+Computer+Science+%F0%9F%92%BB;Learning+in+the+open+%F0%9F%8C%B1" alt="Typing SVG" />
   </a>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abeljoseph24&label=Profile%20Views&color=39D353&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=abeljoseph24&label=Profile%20Views&color=238636&style=for-the-badge" alt="Profile views" />
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-39D353?style=for-the-badge&labelColor=555555" alt="B.Tech Computer Science" />
+  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-238636?style=for-the-badge&labelColor=555555" alt="B.Tech Computer Science" />
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Semesters%20Completed-3-39D353?style=for-the-badge&labelColor=555555" alt="3 semesters completed" />
+  <img src="https://img.shields.io/badge/Semesters%20Completed-3-238636?style=for-the-badge&labelColor=555555" alt="3 semesters completed" />
 </p>
 
 <br/>
@@ -26,7 +26,6 @@
 <p align="center">
   B.Tech Computer Science student at <b>Symbiosis International University</b><br/>
   Currently in my <b>4th semester</b><br/>
-  Ask me about <b>Python, C++, C and DBMS (SQL)</b><br/>
   Building projects, experimenting, and learning in the open
 </p>
 
@@ -36,6 +35,30 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c,java,html,css,mysql,git,github,vscode&theme=dark" alt="Tech stack" />
+</p>
+
+<br/>
+
+<h2 align="center">College Coursework</h2>
+
+<p align="center">
+  C Programming · Object-Oriented Programming · Python · Java<br/>
+  Data Structures · Operating Systems · DBMS (SQL)<br/>
+  Web Development · Software Engineering (SDLC)<br/>
+  Computer Architecture & Organization · x86 Assembly<br/>
+  Microcontrollers & Sensors · Cybersecurity Fundamentals
+</p>
+
+<br/>
+
+<h2 align="center">Beyond Code</h2>
+
+<p align="center">
+  Design Coordinator,
+  <a href="PASTE_GDSC_LINKEDIN_URL"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="18" /> <b>GDSC SIT Pune</b></a><br/>
+  Ex-Media Coordinator,
+  <a href="PASTE_QUANTUM_CLUB_LINKEDIN_URL"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="18" /> <b>Symbiosis Quantum Club</b></a><br/>
+  🏀 Basketball · 🏓 Table Tennis · 🏸 Badminton
 </p>
 
 <br/>

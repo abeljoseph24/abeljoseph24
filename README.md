@@ -24,10 +24,10 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  🎓 B.Tech. Computer Science student at <b>Symbiosis International University</b><br/>
-  📚 Completed <b>3 semesters</b> so far<br/>
-  💬 Ask me about <b>Python, C++, C and DBMS (SQL)</b><br/>
-  🚀 Building projects, experimenting, and learning in the open
+  B.Tech Computer Science student at <b>Symbiosis International University</b><br/>
+  Currently in my <b>4th semester</b><br/>
+  Ask me about <b>Python, C++, C and DBMS (SQL)</b><br/>
+  Building projects, experimenting, and learning in the open
 </p>
 
 <br/>

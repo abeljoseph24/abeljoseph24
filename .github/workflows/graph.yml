@@ -1,0 +1,47 @@
+name: Rounded contribution graph
+
+on:
+  push:
+    paths: [".github/workflows/graph.yml"]
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw graph
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          q = '{user(login:"abeljoseph24"){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionLevel weekday}}}}}}'
+          req = urllib.request.Request("https://api.github.com/graphql",
+              json.dumps({"query": q}).encode(),
+              {"Authorization": "bearer " + os.environ["TOKEN"]})
+          data = json.load(urllib.request.urlopen(req))
+          weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          colors = {"NONE": "#161b22", "FIRST_QUARTILE": "#0e4429",
+                    "SECOND_QUARTILE": "#006d32", "THIRD_QUARTILE": "#26a641",
+                    "FOURTH_QUARTILE": "#39d353"}
+          w, h = len(weeks) * 14 + 28, 7 * 14 + 28
+          svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
+          svg += f'<rect width="{w}" height="{h}" rx="14" fill="#0d1117"/>'
+          for x, week in enumerate(weeks):
+              for d in week["contributionDays"]:
+                  svg += f'<rect x="{15 + x * 14}" y="{15 + d["weekday"] * 14}" width="11" height="11" rx="3" fill="{colors[d["contributionLevel"]]}"/>'
+          open("graph.svg", "w").write(svg + "</svg>")
+          EOF
+      - name: Save graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add graph.svg
+          git diff --staged --quiet || git commit -m "Update graph"
+          git push
